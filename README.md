@@ -36,5 +36,10 @@ A robust, **command-line password manager built in Java** that demonstrates adva
 - **Gson** – for JSON serialization before encryption
 
 ---
+##  For Running :
+Compile :
+          javac -cp "src;lib/gson-2.10.1.jar" src/com/passwordmanager/Main.java -d bin
 
+Run:
+          java -cp "bin;lib/gson-2.10.1.jar" com.passwordmanager.Main
 
